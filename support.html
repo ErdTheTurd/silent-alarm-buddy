@@ -3,19 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support — Snoozzo</title>
-  <meta name="description" content="Help for Snoozzo, the silent Apple Watch alarm. How the vibration wake works, wearing the watch at night, and the wake check.">
+  <title>Support · Snoozzo</title>
+  <meta name="description" content="Help with Snoozzo, the silent Apple Watch alarm: sleeping through it, the wake check, snooze limits and how to reach me.">
   <link rel="canonical" href="https://erdtheturd.github.io/silent-alarm-buddy/support.html">
   <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="theme-color" content="#15233A">
+  <meta name="theme-color" content="#121D31">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Support — Snoozzo">
-  <meta property="og:description" content="Help for Snoozzo, the silent Apple Watch alarm.">
+  <meta property="og:site_name" content="Snoozzo">
+  <meta property="og:title" content="Support · Snoozzo">
+  <meta property="og:description" content="Help with Snoozzo, the silent Apple Watch alarm: sleeping through it, the wake check, snooze limits and how to reach me.">
   <meta property="og:url" content="https://erdtheturd.github.io/silent-alarm-buddy/support.html">
   <meta property="og:image" content="https://erdtheturd.github.io/silent-alarm-buddy/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -23,53 +26,82 @@
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="index.html">
-        <img src="assets/icon-64.png" width="28" height="28" alt="">
-        Snoozzo
+        <img src="assets/icon-64.png" width="30" height="30" alt="">
+        <span>Snoozzo</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
+        <a class="nav-how" href="index.html#morning">How it works</a>
         <a href="support.html" aria-current="page">Support</a>
         <a href="privacy.html">Privacy</a>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="page">
-    <div class="wrap">
-      <header class="page-header">
-        <h1>Support</h1>
-        <p class="updated">A few things that come up, and how to reach me.</p>
-      </header>
-      <article>
-        <h2>How does the silent wake work?</h2>
-        <p>Snoozzo is a watch-only alarm. At the time you set, it vibrates on your wrist. There is no sound — no speaker, no ringtone. If you turn on the pre-alarm, a soft crescendo starts a few minutes earlier. The person next to you can keep sleeping.</p>
+  <main id="main">
+    <section class="page-top">
+      <svg class="sky" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M1250 62c-40 10-68 50-62 94 6 46 48 78 96 74-38-12-64-48-62-88 2-38 14-64 28-80z" fill="#F3E2B8" opacity=".9"/>
+        <g fill="#E8D9B0"><circle cx="92" cy="86" r="1.5"/><circle cx="318" cy="54" r="1.7"/><circle cx="604" cy="40" r="1.4"/><circle cx="866" cy="70" r="1.6"/><circle cx="1090" cy="44" r="1.3"/><circle cx="1380" cy="300" r="1.2"/><circle cx="980" cy="230" r="1"/><circle cx="740" cy="160" r="1"/></g>
+        <path d="M520 92l3 11 11 3-11 3-3 11-3-11-11-3 11-3z" fill="#F3E2B8"/>
+      </svg>
+      <div class="wrap">
+        <h1>Support. <em>Mostly about sleeping through things.</em></h1>
+        <p class="intro">Here’s what people actually ask. If yours isn’t on the list, the email is at the bottom.</p>
+      </div>
+    </section>
 
-        <h2>Do I need to wear the Watch, and keep it charged?</h2>
-        <p>Yes. You only feel the alarm if the Watch is on your wrist and has enough battery to last the night. Charge it before bed, and wear it when you sleep. If it’s on the charger or the nightstand, you won’t feel a thing — and Snoozzo can’t confirm you got up either.</p>
+    <section class="page-body">
+      <div class="wrap">
+        <aside class="page-aside" aria-label="Contact">
+          <div class="stamp">
+            <p><b>Email</b><a href="mailto:support@snoozzo.com">support@snoozzo.com</a><!-- TODO: snoozzo.com email not set up yet --></p>
+            <p><b>Helps a lot</b>Your Apple Watch model and watchOS version.</p>
+            <p><b>Who answers</b>Me. It’s a one-person app, so give it a day or two.</p>
+          </div>
+        </aside>
+        <article class="prose">
+          <h2>I slept right through it.</h2>
+          <p>Sorry. Run through these before tonight:</p>
+          <ul>
+            <li><strong>Was the watch on your wrist?</strong> If it was on the charger or the nightstand, you won’t feel a thing.</li>
+            <li><strong>Did it have battery?</strong> It needs enough charge to last the night. Charge it in the evening, then wear it to bed.</li>
+            <li><strong>Did it arm?</strong> Open Snoozzo on the watch within 36 hours of the alarm. The Alarms screen says Armed when it’s ready.</li>
+            <li><strong>Is it strong enough?</strong> In Wake feel, try Strong with the Double rhythm, and turn on the gentle ramp so it builds before the alarm.</li>
+          </ul>
+          <p>There’s no sound to fall back on. If vibration never wakes you, Snoozzo probably isn’t the right alarm for you, and that’s okay.</p>
 
-        <h2>What is the wake check?</h2>
-        <p>When you tap I’m up, Snoozzo asks you to tap three lights in the order they lit up, so it knows you’re actually awake. About three minutes later it asks again (“Still awake?”). If you miss either check, the buzzing comes back.</p>
+          <h2>Do I need my iPhone?</h2>
+          <p>No. Snoozzo is an Apple Watch app, start to finish. There’s no iPhone app to install or keep open. Once the alarm is armed, the watch does the rest by itself.</p>
 
-        <h2>Does it work without the iPhone nearby?</h2>
-        <p>Snoozzo runs on the Watch — there’s no iPhone app to keep open. Open Snoozzo on your Watch within 36 hours of the alarm so it can arm. Once it’s armed, the Watch handles the wake itself.</p>
+          <h2>What is the wake check, exactly?</h2>
+          <p>When you tap <i>I’m up</i>, three lights blink in an order and you tap them back in the same order. About three minutes later it asks “Still awake?” If you miss either one, the buzzing comes back.</p>
 
-        <h2>Can I change how the buzzing feels?</h2>
-        <p>Yes. You can set intensity to Soft, Medium, or Strong, and choose a Pulse, Wave, or Double pattern. You can also set a pre-alarm ramp and limit how many times you’re allowed to snooze, or turn snooze off.</p>
+          <h2>Will it wake the person next to me?</h2>
+          <p>It doesn’t make any sound, so there’s nothing in the room to hear. It’s a buzz on your wrist. If they’re a very light sleeper, start with Soft, which is the gentlest setting.</p>
 
-        <h2>Does Snoozzo collect my data?</h2>
-        <p>No. There’s no account, and the app doesn’t use the network. Alarms, settings, and streaks stay on the Watch. The details are in the <a href="privacy.html">privacy policy</a>.</p>
+          <h2>How do snoozes work?</h2>
+          <p>You can allow up to 5 snoozes, each 1 to 15 minutes long, or turn snooze off completely. You’ll find it in Wake feel.</p>
 
-        <h2>How do I get in touch?</h2>
-        <p>Email <a href="mailto:support@snoozzo.com">support@snoozzo.com</a><!-- TODO: snoozzo.com email not set up yet --> and I’ll get back to you. Please include your Apple Watch model and watchOS version if something isn’t working as expected.</p>
-      </article>
-    </div>
+          <h2>What counts toward my streak?</h2>
+          <p>A morning counts when you finish the wake and the “Still awake?” check after it. Your streak and wake history live on the watch.</p>
+
+          <h2>Does Snoozzo collect my data?</h2>
+          <p>No. No account, no network, nothing sent anywhere. The <a href="privacy.html">privacy policy</a> has the details.</p>
+
+          <h2>Still stuck?</h2>
+          <p>Email me and tell me what happened. Include your Apple Watch model and watchOS version if something isn’t working.</p>
+          <a class="mail" href="mailto:support@snoozzo.com">support@snoozzo.com</a><!-- TODO: snoozzo.com email not set up yet -->
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Edward Dunn</p>
+      <p>Made by Edward Dunn. © 2026</p>
       <nav class="footer-links" aria-label="Footer">
-        <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
     </div>
   </footer>
