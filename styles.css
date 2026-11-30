@@ -69,7 +69,7 @@ p + p { margin-top: 1em; }
 /* how */
 .how { padding: 120px 0; border-top: 1px solid var(--rule); }
 .screens { list-style: none; margin-top: 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; }
-.screen { width: 100%; max-width: 280px; aspect-ratio: 416 / 500; object-fit: cover; object-position: top; border-radius: 22% / 18%;
+.screen { width: 100%; max-width: 280px; height: auto; object-fit: contain; border-radius: 10% / 8.4%; background: #000;
   box-shadow: 0 0 0 1px rgba(255,255,255,.07), 0 0 0 9px #07090d, 0 0 0 10px rgba(255,255,255,.08), 0 40px 60px -30px rgba(0,0,0,.8); margin: 10px 10px 0; }
 .when { margin-top: 40px; font-family: var(--serif); font-size: 1.55rem; line-height: 1; color: var(--moon); }
 .screens li p:not(.when) { margin-top: 12px; color: var(--muted); max-width: 20rem; }
